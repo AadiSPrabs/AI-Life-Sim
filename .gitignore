@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Project specific saves
+save.json
+brain_qtable.npy
+
+# OS generated files
+.DS_Store
+Thumbs.db
